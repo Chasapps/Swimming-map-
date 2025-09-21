@@ -1,0 +1,197 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "andrew-boy-charlton",
+        "name": "Andrew (Boy) Charlton Pool",
+        "type": "Harbour lap pool",
+        "suburb": "The Domain / Woolloomooloo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2222,
+          -33.8685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "north-sydney-olympic",
+        "name": "North Sydney Olympic Pool",
+        "type": "Harbour lap pool",
+        "suburb": "Milsons Point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2115,
+          -33.8475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "maccallum",
+        "name": "Maccallum Seawater Pool",
+        "type": "Tidal harbour pool",
+        "suburb": "Cremorne Point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2253,
+          -33.8426
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "murray-rose-redleaf",
+        "name": "Murray Rose Pool (Redleaf)",
+        "type": "Harbour baths (netted)",
+        "suburb": "Double Bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2452,
+          -33.8756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "dawn-fraser-baths",
+        "name": "Dawn Fraser Baths",
+        "type": "Harbour baths (netted)",
+        "suburb": "Balmain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1657,
+          -33.8566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "greenwich-baths",
+        "name": "Greenwich Baths",
+        "type": "Harbour baths (netted)",
+        "suburb": "Greenwich"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.1815,
+          -33.8326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "balmoral-baths",
+        "name": "Balmoral Baths",
+        "type": "Harbour baths (netted)",
+        "suburb": "Balmoral (Middle Harbour)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2547,
+          -33.8256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "northbridge-baths",
+        "name": "Northbridge Baths",
+        "type": "Harbour baths (netted)",
+        "suburb": "Northbridge (Middle Harbour)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2143,
+          -33.8067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "little-manly-baths",
+        "name": "Little Manly Cove Baths",
+        "type": "Harbour baths (netted)",
+        "suburb": "Manly"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2934,
+          -33.7994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "fairlight-pool",
+        "name": "Fairlight Tidal Swimming Pool",
+        "type": "Tidal harbour pool",
+        "suburb": "Fairlight"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2794,
+          -33.7985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "watsons-bay-baths",
+        "name": "Watsons Bay Baths",
+        "type": "Harbour baths (netted)",
+        "suburb": "Watsons Bay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2825,
+          -33.8439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "clontarf-baths",
+        "name": "Clontarf Baths",
+        "type": "Harbour baths (netted)",
+        "suburb": "Clontarf (Middle Harbour)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2487,
+          -33.8025
+        ]
+      }
+    }
+  ]
+}
